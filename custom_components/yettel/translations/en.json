@@ -1,0 +1,60 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Yettel",
+        "description": "Sign in with your online.yettel.hu username and password.",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reauthenticate Yettel",
+        "description": "The saved password is no longer accepted. Enter the current password.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to online.yettel.hu",
+      "invalid_auth": "Invalid username or password",
+      "otp_required": "The portal asked for an SMS one-time code. Disable SMS login or complete the login in a browser first.",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This Yettel account is already configured",
+      "reauth_successful": "Authentication was successful"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Yettel settings",
+        "description": "Choose the allowance name shown on the portal and how often Home Assistant should refresh the data.",
+        "data": {
+          "allowance_name": "Allowance name",
+          "scan_interval": "Update interval"
+        },
+        "data_description": {
+          "allowance_name": "Exact name of the data allowance on the usage page. If a phone number does not have this row, the main internet allowance is used.",
+          "scan_interval": "Polling interval in hours. Allowed range: 0.5 to 24. Default: 3."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "quota": {
+        "name": "Quota"
+      },
+      "remaining": {
+        "name": "Remaining"
+      },
+      "valid_until": {
+        "name": "Valid until"
+      }
+    }
+  }
+}

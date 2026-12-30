@@ -1,0 +1,60 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Yettel",
+        "description": "Jelentkezz be az online.yettel.hu felhasználóneveddel és jelszavaddal.",
+        "data": {
+          "username": "Felhasználónév",
+          "password": "Jelszó"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Yettel újrahitelesítés",
+        "description": "A mentett jelszót a portál már nem fogadja el. Add meg a jelenlegi jelszót.",
+        "data": {
+          "password": "Jelszó"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Nem sikerült kapcsolódni az online.yettel.hu oldalhoz",
+      "invalid_auth": "Hibás felhasználónév vagy jelszó",
+      "otp_required": "A portál SMS egyszeri kódot kért. Kapcsold ki az SMS-es belépést, vagy lépj be előbb böngészőből.",
+      "unknown": "Váratlan hiba"
+    },
+    "abort": {
+      "already_configured": "Ez a Yettel fiók már be van állítva",
+      "reauth_successful": "A hitelesítés sikerült"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Yettel beállítások",
+        "description": "Add meg a portálon látható keretmegnevezést, és hogy milyen gyakran frissüljenek az adatok.",
+        "data": {
+          "allowance_name": "Keret megnevezése",
+          "scan_interval": "Frissítési időköz"
+        },
+        "data_description": {
+          "allowance_name": "A forgalmi oldalon szereplő adatkeret pontos neve. Ha egy telefonszámon nincs ilyen sor, a fő internetes keret kerül felhasználásra.",
+          "scan_interval": "Lekérdezési időköz órában. Engedélyezett tartomány: 0,5–24. Alapértelmezés: 3."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "quota": {
+        "name": "Keret"
+      },
+      "remaining": {
+        "name": "Felhasználható"
+      },
+      "valid_until": {
+        "name": "Érvényesség vége"
+      }
+    }
+  }
+}
